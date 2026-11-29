@@ -42,6 +42,7 @@ http://50.7.233.114:8278/videolandzonghe/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/60a89f6e-df74-4d1f-b4ab-c399ab81942b.jpg" group-title="酒店源",八大第一HD
 http://50.7.233.114:8278/badafirst/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/9e8a92e3-bc90-4cf1-a9f6-3356541915a8.jpg" group-title="酒店源",八大綜合HD
+http://45.38.60.54:21012/lr/dLQ2dP1IjWJyzCsovCf4zWyejNt8QZe8vZnBjRBl6PF/playlist.m3u8?cu=881505fa&cd=98ff1709&cp=a08b3b9a&cn=0cf7213d&rp=nE04dlF4nLm4nP_&tid=m9c00d3e4b8fb&ct=20785&tsum=f0a4411806944c079082d3681e2df98d
 http://50.7.233.114:8278/badazhonghe/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=658e11d4816deae0611ac7f69bc772bc&st2=1607355381&ss=352740687ca035766595d9e73c245d13
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://jrys.top/channellogo/%E4%B8%89%E7%AB%8B%E7%BB%BC%E5%90%88%E5%8F%B0.png" group-title="酒店源",三立綜合HD
 http://50.7.233.114:8278/sanlizhonghe/playlist.m3u8?tid=m3362167a08a014596868&ct=17874&tsum=4472a7c943b67bf52fe5e836ca9f3b6b
