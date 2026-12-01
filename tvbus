@@ -2455,9 +2455,6 @@ E樂,tvbus://3NAMsjq7C9ADXeuaxo9se7BYVtMRLAJ91C9ZBKNXNRq45jycqi
 佳樂,tvbus://4LrPnKyAbaaj6SqQq6W3ntCdivX5HmAuu2S8VcgACQWUY6TUqg
 剧乐酷,tvbus://4KNC5zC1rnQmyan9WwouMymChXNy5uEToKufDeyoqSjBHkzpom
 HBO HD ID,tvbus://4h1ZJdMscRPwdsPVKp7LY2ZSVQ2WpnftFumJHiLn4xu3dzymNk
-
-# 华视界 VSTC 直播目录（985 个频道）
-# tvbus:// 需要支持 tvbus P2P 的内核（FongMi / 影视TV 等），纯 HTTP 播放器打不开
 🏵️港澳頻道🏵️,#genre#
 翡翠台(多音轨),tvbus://4iBBBYHoXYz6oCpwfULTGMFHkrrhtqPchMStHLGRamZ4BNU344
 明珠台,tvbus://3VV4pi6QZDjQ31wZFiXhbinsDvpeJ9ThyFqrH4sNJ4ji2VPDd7
