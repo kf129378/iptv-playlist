@@ -50,3 +50,5 @@ http://50.7.233.114:8278/Tvbasia/playlist.m3u8
 http://176868.cloud/506c49c31419ee62f4fa37e97b81cfd3/1f57f5ce5cc25280b5ae2291bf2b1d20/4a8614f9718d283503e6a4328610930e/index.m3u8
 #EXTINF:-1 tvg-id="世新" tvg-name="三立國際台" tvg-logo="https://jrys.top/channellogo/%E4%B8%89%E7%AB%8B%E5%9B%BD%E9%99%85%E5%8F%B0.png" group-title="其他系列",三立國際台
 mitv://147.135.39.171:9906/6aa2b765000999e5418bf3dc02db2d3d
+#EXTINF:-1 tvg-id="世新" tvg-name="海峽衛視" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/d/df/Fujian_haixiatv.jpg?utm_source=zh.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" group-title="其他系列",海峽衛視
+http://8.137.121.66:20241/849119120
