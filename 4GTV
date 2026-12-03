@@ -15,12 +15,8 @@ http://192.187.124.34:81/live/hsjcys.m3u8
 http://192.187.124.34:81/live/ihotayx.m3u8
 #EXTINF:-1 tvg-id="世新" tvg-name="CATCHplay" tvg-logo="https://iptv.yang-1989.xyz/logo/CATCHPLAY電影台.webp" group-title="其他系列",CATCHPlay電影
 https://lihi2.cc/COtBl
-#EXTINF:-1 tvg-id="世新" tvg-name="東森電影" tvg-logo="https://jrys.top/channellogo/%E4%B8%9C%E6%A3%AE%E7%94%B5%E5%BD%B1.png" group-title="其他系列",東森電影
-http://4ozWs8ifu5dHRFFtgtEyX8xt1tv4hWZbu7jBu8aMBcrzy5FYKf
-#EXTINF:-1 tvg-id="世新" tvg-name="美亞電影HK" tvg-logo="https://github.com/me-site/TVLOGO/blob/main/logo/CNHK/%E7%BE%8E%E4%BA%9A%E7%94%B5%E5%BD%B1%E9%A6%99%E6%B8%AF.png?raw=true" group-title="其他系列",美亞電影HK
-https://lihi.cc/qeA7e
-#EXTINF:-1 tvg-id="世新" tvg-name="PopC" tvg-logo="https://iptv.yang-1989.xyz/logo/PopC.webp" group-title="其他系列",PopC
-https://lihi.cc/Gp1Qg
+#EXTINF:-1 tvg-id="世新" tvg-name="KIX" tvg-logo="https://jrys.top/channellogo/KIX.png" group-title="其他系列",KIX
+http://caonima.898757.xyz/l/GEmG3wAGpgcDvi40I7DMpCbnuYrQlRDQXWBTwUvgRuc0OM02FBrC952M3tPAOtYa/index.m3u8
 #EXTINF:-1 tvg-id="世新" tvg-name="CHC影迷" tvg-logo="https://jrys.top/channellogo/CHC%E5%BD%B1%E8%BF%B7%E7%94%B5%E5%BD%B1.png" group-title="其他系列",CHC影迷
 https://lihi3.cc/0ukYX
 #EXTINF:-1 tvg-id="世新" tvg-name="CHC動作" tvg-logo="https://jrys.top/channellogo/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png" group-title="其他系列",CHC動作
@@ -54,5 +50,3 @@ http://50.7.233.114:8278/Tvbasia/playlist.m3u8
 http://176868.cloud/506c49c31419ee62f4fa37e97b81cfd3/1f57f5ce5cc25280b5ae2291bf2b1d20/4a8614f9718d283503e6a4328610930e/index.m3u8
 #EXTINF:-1 tvg-id="世新" tvg-name="三立國際台" tvg-logo="https://jrys.top/channellogo/%E4%B8%89%E7%AB%8B%E5%9B%BD%E9%99%85%E5%8F%B0.png" group-title="其他系列",三立國際台
 mitv://147.135.39.171:9906/6aa2b765000999e5418bf3dc02db2d3d
-#EXTINF:-1 tvg-id="世新" tvg-name="KIX" tvg-logo="https://jrys.top/channellogo/KIX.png" group-title="其他系列",KIX
-http://caonima.898757.xyz/l/GEmG3wAGpgcDvi40I7DMpCbnuYrQlRDQXWBTwUvgRuc0OM02FBrC952M3tPAOtYa/index.m3u8
