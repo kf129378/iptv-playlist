@@ -53,3 +53,5 @@ http://176868.cloud/506c49c31419ee62f4fa37e97b81cfd3/1f57f5ce5cc25280b5ae2291bf2
 mitv://147.135.39.171:9906/6aa2b765000999e5418bf3dc02db2d3d
 #EXTINF:-1 tvg-id="世新" tvg-name="海峽衛視" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/d/df/Fujian_haixiatv.jpg?utm_source=zh.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" group-title="其他系列",海峽衛視
 http://8.137.121.66:20241/849119120
+#EXTINF:-1 tvg-id="世新" tvg-name="B4U" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.EK-PlPYlIQRW9XvlvRzgnwAAAA?r=0&pid=Api&h=220&P=0" group-title="其他系列",B4U Bhojpuri Plus
+https://cc-t2mudtkmuz4wb.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t2mudtkmuz4wb/B4U_Bhojpuri/master.m3u8
