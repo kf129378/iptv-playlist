@@ -15,6 +15,8 @@ http://192.187.124.34:81/live/hsjcys.m3u8
 http://192.187.124.34:81/live/ihotayx.m3u8
 #EXTINF:-1 tvg-id="世新" tvg-name="CATCHplay" tvg-logo="https://iptv.yang-1989.xyz/logo/CATCHPLAY電影台.webp" group-title="其他系列",CATCHPlay電影
 https://lihi2.cc/COtBl
+#EXTINF:-1 tvg-id="世新" tvg-name="PopC" tvg-logo="https://iptv.yang-1989.xyz/logo/PopC.webp" group-title="其他系列",PopC
+https://lihi.cc/Gp1Qg
 #EXTINF:-1 tvg-id="世新" tvg-name="KIX" tvg-logo="https://jrys.top/channellogo/KIX.png" group-title="其他系列",KIX
 http://caonima.898757.xyz/l/GEmG3wAGpgcDvi40I7DMpCbnuYrQlRDQXWBTwUvgRuc0OM02FBrC952M3tPAOtYa/index.m3u8
 #EXTINF:-1 tvg-id="世新" tvg-name="CHC影迷" tvg-logo="https://jrys.top/channellogo/CHC%E5%BD%B1%E8%BF%B7%E7%94%B5%E5%BD%B1.png" group-title="其他系列",CHC影迷
