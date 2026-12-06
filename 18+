@@ -1,40 +1,43 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/11bc4a78-b8ce-45e5-973c-0a6119b30c3a.jpg" group-title="酒店源+",松視1
 http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/88.ts
-http://36.235.101.41:8022/udp/230.1.2.142:11111
+http://23.237.228.134/stream/s_cjzZaVjOenn1yq7yxkLmDomXN3wnZf39QKbwO43LDus/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/699bb22e-7d0b-4af6-b408-c9b294fdf3fc.jpg" group-title="酒店源+",松視2
 http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/89.ts
-http://36.235.101.41:8022/udp/224.1.4.149:11111
+http://23.237.228.134/stream/s_tNXhN0-O4E-ZewHTr_DgogI6to1PfurmsPfsrliCQ0Q/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/81431f04-f2cc-4639-a8fb-b00a34626baf.jpg" group-title="酒店源+",松視3
 http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/90.ts
-http://36.235.101.41:8022/udp/224.1.4.253:11111
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/eaaa3a75-ba73-4d2b-997d-211050f16375.jpg" group-title="酒店源+",松視4(IJK軟解)
+http://23.237.228.134/stream/s_bbHDFZDlH3kbotZjXRCarcn9FKSxJNGAqhmQKZt9z7w/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/eaaa3a75-ba73-4d2b-997d-211050f16375.jpg" group-title="酒店源+",松視4
 http://23.237.228.134/stream/s__ztS11mubq-ihaW_EOCJSZjKsNH-9QM6Q3Wb-fgwNRI/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/a0e10586-6af7-4e7a-b4cf-2a3ea5a0a7e2.jpg" group-title="酒店源+",Hiplay玩家頻道
-http://77.90.15.78/YC20161015.php?id=16
+http://23.237.228.134/stream/s_qHG2oMc6xPTc4r5ioYeScKWPzIxMXnSAQNNs64Oo3I8/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/38d5e825-5c1f-4e61-86b0-46480998b1eb.jpg" group-title="酒店源+",潘多拉粉紅
-http://srteamhls.gotvsports.com:41111/04v9iycrpkoelo1b/index.m3u8
+http://23.237.228.134/stream/s_81DYIq2P8JACFfatDPvmcka_4KRmPCC7ZObdfkEXiAY/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/045a5f9a-5f14-439e-b530-1403c253cc49.jpg" group-title="酒店源+",潘多拉完美
 http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/86.ts
+http://23.237.228.134/stream/s_-GGwEZDlH00IuCTxADIKk518JRmaKEFxZizRuIIZ7Fs/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/a7883dc7-0043-4dc1-9aac-fc058a54b991.jpg" group-title="酒店源+",彩虹R
-http://36.235.101.41:8022/udp/224.1.4.175:11111
+http://23.237.228.134/stream/s_bp0L2YWvEMpp6VSto5tNSw8MP5kCo_VxVXQL66zf3lo/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/6e651752-07cd-4ce1-82b0-e6ec96748c90.jpg" group-title="酒店源+",彩虹E
 http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/8c855daa/index.m3u8
 http://36.235.101.41:8022/udp/224.1.4.141:11111
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/073b24df-c70c-4301-8a1e-c61a59e93250.jpg" group-title="酒店源+",彩虹K
+http://23.237.228.134/stream/s_VdNc7G8_A70AGfwgtGWND1nZd8zeV3O87qu4ontvExo/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/f7dc8732-3f2f-4023-9a1a-b965cd2f0074.jpg" group-title="酒店源+",彩虹電影
-http://36.235.101.41:8022/udp/224.1.4.164:11111
+http://23.237.228.134/stream/s_u4FPaYehPGBfFBMmpJ9GFVkAEQYlfRk7WyJIwgaJuPc/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/fbe2894d-f5b2-45fb-8514-696e600e1111.jpg" group-title="酒店源+",樂活頻道
-http://srteamhls.gotvsports.com:41111/i0a2mditbdzv0h4e/index.m3u8
+http://23.237.228.134/stream/s_ubEc-5WVJxnqfQqmUx_ZI_c0RaGzlJME7OOsqXWKa_Y/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/9ddea0f1-34cc-447d-a1b5-c0bba3ddc871.jpg" group-title="酒店源+",HOT
-http://srteamhls.gotvsports.com:41111/krxh0hci5hfbsq7o/index.m3u8
+http://23.237.228.134/stream/s_DcWXobUK-zXyDgjCCGTpDw-uYCZK5NyXQhcRKnhYsVI/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/b6e7c60d-fe03-4eb5-a9e9-36a2c46f7179.jpg" group-title="酒店源+",Happy
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/mdfdc125/index.m3u8
+http://23.237.228.134/stream/s_zpmx0p8c62ou-mRiO8iCzRX8KYpaklHRPTrT0chLkFs/index.m3u8
 http://36.235.101.41:8022/udp/224.1.4.186:11111
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/eae9b9b8-5e68-46f9-9e7b-88379f41861b.jpg" group-title="酒店源+",香蕉台
+http://23.237.228.134/stream/s_KMuvw2IclPbZqWuM0mZJTqbr5JlqcQWfhtUD_pRsD6M/index.m3u8
 http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/117.ts
-http://36.235.101.41:8022/udp/224.1.4.205:11111
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/162f23c1-7f68-4ba8-846f-2b58f35976f5.jpg" group-title="酒店源+",極限電影
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/8c855fdf/index.m3u8
+http://23.237.228.134/stream/s_yhVJEp5IxlxT24DxlzVTu0NmXG1SPmZ1YK6fFvg9sW4/index.m3u8
 http://36.235.101.41:8022/udp/230.1.2.152:11111
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/77b55449-8e18-4dcb-8c2d-a45c5ee715f1.jpg" group-title="酒店源+",驚豔電影
 http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/87.ts
