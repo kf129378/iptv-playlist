@@ -53,17 +53,19 @@ http://125.227.210.55:3016/VideoInput/play.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/77b55449-8e18-4dcb-8c2d-a45c5ee715f1.jpg" group-title="酒店源+",驚豔4台
 http://125.227.210.55:1009/VideoInput/play.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://tse4.mm.bing.net/th/id/OIP.Z_-RH7ufJucyi56LLk3TVQHaEo?r=0&pid=Api&h=220&P=0" group-title="酒店源+",風雲夜場11
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/asdm3134/index.m3u8
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/8jainsbq/index.m3u8
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/v19a2133/index.m3u8
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/56ffe9b8/index.m3u8
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/2a8cba45/index.m3u8
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/48a8dcb9/index.m3u8
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/e8f7e463/index.m3u8
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/846a1ghm/index.m3u8
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/1bf4a301/index.m3u8
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/ahun18hg/index.m3u8
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/84a15gbc/index.m3u8
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/952a3vvv/index.m3u8
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/984fa1vb/index.m3u8
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/456oinav/index.m3u8
+HOT,tvbus://3oJpCLq7Vxa3Yg5hLEWU35RMkEYbiZc8ZuRH6H8bKTRxbjr8zt
+HAPPY,tvbus://4rBFPCrZbyuCfft7MQ5cr8qdEc8BeywPzLU3scXXpHSab7Qkrh
+Hiplay,tvbus://3cbUv9bG7JYNhzcL51rMyZAoEvg1JwLWVitXB4srJycBv5efGp
+松視1台,tvbus://3M8VyLdfUJ5ogUzVfXD6ZCSjrnF7uyUphzgwW7hpqgAmQFkers
+松視2台,tvbus://414gi19G6FKtKUUjeJUKpZwWcKYBsEZv9PSJ6xRz4jnrueVMiq
+松視3台,tvbus://4hkS3ho9wCHGSKNAGuvMPWN2wcMKmoj1jW3onkFiDaEsv1jpjC
+松視4台,tvbus://4oy65YZg4W86ztpcgYkhwNhBGM1A1U1bEKW2ngntCZQ9BghypS
+彩虹E台,tvbus://4omVUEHLUeoVnR197rinUzH8dEZiiQmqEDDtWznP8pGzEePt8H
+彩虹電影,tvbus://4n9ZJDWTC1jvJRkgfUVXGxsy9ukxqU71Hde55k9EqVHc8eSMEE
+樂活頻道,tvbus://3NuSeQJX3maGpoZhhuZBmfyRwpuK1ajsNTbTjJHYfdy6U4ynMU
+香蕉台HD,tvbus://42WyYSpfig9Pi68jSXxqJZ7euvbZc5nPUgNvgdj7KgwzJLyB1W
+驚豔台HD,tvbus://4Uz6XzbDM4WAhzWqQ5uSVcQCwjDGw618ZushF1PnYNYwAKQmAR
+彩虹K頻道,tvbus://4Dk8oH1vW3vArFfVhWXPdoZ6AxsHUUwvvg7R7urPhY67YnA8dE
+潘朵啦玩美台,tvbus://4Q6AhX2jNYe6wyrVDW74Kq832Q9P47GJnGAvYpFxHHzDc4i8bN
+潘朵啦粉紅台,tvbus://3eVDiPhLxxBDCw1W4ThvHXXa19nF6bRAYYN9fRAqNJksYbqEq3
+極限电影台,tvbus://3ZhpdgUvWh9aeEiWrTHkpbHRyYSpTwbpu1Yn4BhCXpcoQncU6o
