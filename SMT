@@ -123,7 +123,7 @@ http://50.7.233.114:8278/ettvmovie/playlist.m3u8?tid=mcf8bbea8e5a04&ct=117205702
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/617cfe76-66f8-4a43-be9e-745bb3f74dde.png" group-title="酒店源",緯來電影HD
 http://50.7.233.114:8278/videolandmovie/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/e70b3ff6-f05d-404c-95c9-65c3ea26f39c.png" group-title="酒店源",龍祥時代HD
-http://50.7.233.114:8278/lungxiangtime_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=1cfeb881ed32c38b1f8b01977b0103d2
+http://50.7.38.210:8072/lungxiangtime_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=1cfeb881ed32c38b1f8b01977b0103d2
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/16a0d4ca-8376-46ce-884c-77a514be0d19.png" group-title="酒店源",好萊塢電影HD
 http://50.7.233.114:8278/hollywoodmovies_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=ca189342da76b37db533b8735ad5648b&st2=1607359965&ss=7ccac264ad3c387cb90586015e58e4d1
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/a3425a45-f533-4283-afe3-0839a226f7e2.jpg" group-title="酒店源",東森洋片
