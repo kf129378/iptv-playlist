@@ -56,7 +56,7 @@ http://176868.cloud/506c49c31419ee62f4fa37e97b81cfd3/1f57f5ce5cc25280b5ae2291bf2
 #EXTINF:-1 tvg-id="世新" tvg-name="三立國際台" tvg-logo="https://jrys.top/channellogo/%E4%B8%89%E7%AB%8B%E5%9B%BD%E9%99%85%E5%8F%B0.png" group-title="其他系列",三立國際台
 mitv://147.135.39.171:9906/6aa2b765000999e5418bf3dc02db2d3d
 #EXTINF:-1 tvg-id="世新" tvg-name="中天亞洲台" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/424_144.png" group-title="其他系列",中天亞洲台
-http://live.yiwo.uk:50002/index.m3u8?pid=4gtv-4gtv009&sd=1080&proxy=false&token=yiwo
+http://live.yiwo.uk:50002/index.m3u8?pid=4gtv-4gtv109&sd=1080&proxy=false&token=yiwo
 #EXTINF:-1 tvg-id="世新" tvg-name="海峽衛視" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/d/df/Fujian_haixiatv.jpg?utm_source=zh.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" group-title="其他系列",海峽衛視
 http://8.137.121.66:20241/849119120
 #EXTINF:-1 tvg-id="世新" tvg-name="B4U" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.EK-PlPYlIQRW9XvlvRzgnwAAAA?r=0&pid=Api&h=220&P=0" group-title="其他系列",B4U Bhojpuri Plus
