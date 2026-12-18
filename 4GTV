@@ -13,6 +13,10 @@ http://192.187.124.34:81/live/qsjl.m3u8
 http://192.187.124.34:81/live/hsjcys.m3u8
 #EXTINF:-1 tvg-id="世新" tvg-name="iHOT愛院線" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVLogo/main/img/ihot01.png" group-title="其他系列",iHOT愛院線
 http://192.187.124.34:81/live/hsomyy.m3u8
+#EXTINF:-1 tvg-id="世新" tvg-name="東森洋片" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/a3425a45-f533-4283-afe3-0839a226f7e2.jpg" group-title="其他系列",東森洋片
+https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8
+#EXTINF:-1 tvg-id="世新" tvg-name="東森電影" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/29ddfaf6-07b4-433b-aa3d-04188388ab82.jpg" group-title="其他系列",東森電影
+https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
 #EXTINF:-1 tvg-id="世新" tvg-name="CATCHplay" tvg-logo="https://iptv.yang-1989.xyz/logo/CATCHPLAY電影台.webp" group-title="其他系列",CATCHPlay電影
 https://lihi2.cc/COtBl
 #EXTINF:-1 tvg-id="世新" tvg-name="PopC" tvg-logo="https://iptv.yang-1989.xyz/logo/PopC.webp" group-title="其他系列",PopC
