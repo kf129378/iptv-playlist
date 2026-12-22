@@ -35,6 +35,8 @@ http://8.138.7.223/tv/jsws4k.php
 http://45.192.97.170:8880/play/6561.m3u8
 #EXTINF:-1 tvg-id="世新" tvg-name="深圳衛視" tvg-logo="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN4K/深圳卫视4K.png" group-title="其他系列",深圳衛視4K
 http://livepull-tcyzb.sztv.com.cn/4KBack.m3u8
+#EXTINF:-1 tvg-id="世新" tvg-name="貴州衛視" tvg-logo="https://bkimg.cdn.bcebos.com/pic/0e2442a7d933c895d143bc34114e64f082025aafaa75?x-bce-process=image/format,f_auto/quality,Q_70/resize,m_lfit,limit_1,w_536" group-title="其他系列",貴州衛視4K
+https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 #EXTINF:-1 tvg-id="世新" tvg-name="海峽衛視" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/d/df/Fujian_haixiatv.jpg?utm_source=zh.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" group-title="其他系列",海峽衛視
 http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=849119120
 #EXTINF:-1 tvg-id="世新" tvg-name="270虎牙" tvg-logo="https://huyaimg.msstatic.com/avatar/1053/1d/d9fb1fe2130e3f7d5e80379b24ebca_180_135.jpg" group-title="其他系列",陳翔六點半
