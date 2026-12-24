@@ -27,7 +27,7 @@ https://lihi3.cc/uLeTa
 https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
 #EXTINF:-1 tvg-id="世新" tvg-name="CCTV4K" tvg-logo="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CCTV/CCTV4K.png" group-title="其他系列",CCTV4K
 http://39.108.121.82:7004/relay/ysp-cctv4k.m3u8
-#EXTINF:-1 tvg-id="世新" tvg-name="CCTV16 4K" tvg-logo="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CCTV/CCTV16%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B.png" group-title="其他系列",CCTV16 4K
+#EXTINF:-1 tvg-id="世新" tvg-name="CCTV16 4K" tvg-logo="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CCTV/CCTV16奥林匹克.png" group-title="其他系列",CCTV16 4K
 http://39.108.121.82:7004/relay/ysp-cctv164k.m3u8
 #EXTINF:-1 tvg-id="世新" tvg-name="湖南衛視" tvg-logo="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN4K/湖南卫视4K.png" group-title="其他系列",湖南衛視4K
 http://192.187.124.34:81/live/hnws4k.m3u8
