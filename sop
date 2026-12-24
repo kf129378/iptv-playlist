@@ -1,0 +1,706 @@
+港澳,#genre#
+HOY TV,sop://br4.gmtv.net:80/20338
+HOY資訊臺,sop://br4.gmtv.net:80/40008
+NOW LIVE,sop://br4.gmtv.net:80/40001
+NOW NEWS,sop://br4.gmtv.net:80/43002
+RTHK TV 31,sop://br4.gmtv.net:80/40003
+RTHK TV 32,sop://br4.gmtv.net:80/40004
+TVB J1,sop://br4.gmtv.net:80/40032
+TVB PLUS,sop://br4.gmtv.net:80/20098
+TVBS 新聞,sop://br4.gmtv.net:80/23103
+TVB娛樂新聞臺,sop://br4.gmtv.net:80/20104
+TVB明珠臺,sop://br4.gmtv.net:80/23111
+TVB星河頻道,sop://br4.gmtv.net:80/23114
+TVB無線新聞臺,sop://br4.gmtv.net:80/23110
+TVB經典,sop://br4.gmtv.net:80/23096
+VIU TV 6,sop://br4.gmtv.net:80/40025
+VIUTV,sop://br4.gmtv.net:80/23105
+新時代 1,sop://br4.gmtv.net:80/43026
+新時代 2,sop://br4.gmtv.net:80/40021
+新時代西部,sop://br4.gmtv.net:80/40022
+有線18臺,sop://br4.gmtv.net:80/20100
+澳門蓮花,sop://br4.gmtv.net:80/40023
+澳門衛視,sop://br4.gmtv.net:80/40017
+罪案偵緝,sop://br4.gmtv.net:80/20250
+翡翠臺,sop://br4.gmtv.net:80/23106
+耀才財經,sop://br4.gmtv.net:80/40016
+陽光衛視,sop://br4.gmtv.net:80/40028
+香港國際財經臺,sop://br4.gmtv.net:80/40013
+香港衛視HKS,sop://br4.gmtv.net:80/40010
+鳳凰中文臺,sop://br4.gmtv.net:80/20108
+鳳凰衛視臺,sop://br4.gmtv.net:80/20107
+鳳凰資訊臺,sop://br4.gmtv.net:80/20109
+鳳凰香港,sop://br4.gmtv.net:80/20107
+黃金翡翠臺,sop://br4.gmtv.net:80/40009
+臺灣,#genre#
+AXN臺灣,sop://br4.gmtv.net:80/23244
+CI罪案偵緝,sop://br4.gmtv.net:80/20250
+CLASSICA 古典樂,sop://br4.gmtv.net:80/20156
+CN卡通,sop://br4.gmtv.net:80/20264
+DAZN 1,sop://br4.gmtv.net:80/20331
+DAZN 2,sop://br4.gmtv.net:80/20077
+ELTA  1,sop://br4.gmtv.net:80/23253
+ELTA 2,sop://br4.gmtv.net:80/23317
+ELTA 3,sop://br4.gmtv.net:80/23219
+ELTA 4,sop://br4.gmtv.net:80/20373
+ELTA MAX1,sop://br4.gmtv.net:80/20258
+ELTA MAX2,sop://br4.gmtv.net:80/20259
+ELTA MAX3,sop://br4.gmtv.net:80/20260
+ELTA MAX4,sop://br4.gmtv.net:80/20272
+ELTA MAX5,sop://br4.gmtv.net:80/20706
+ELTA MAX6,sop://br4.gmtv.net:80/20707
+ELTA MAX7,sop://br4.gmtv.net:80/20708
+ELTA MAX8,sop://br4.gmtv.net:80/20709
+ELTA影劇臺,sop://br4.gmtv.net:80/20318
+ELTA綜合,sop://br4.gmtv.net:80/20255
+ELTV英語學習臺,sop://br4.gmtv.net:80/20802
+EYE TV旅遊,sop://br4.gmtv.net:80/20256
+I-FUN 動漫臺,sop://br4.gmtv.net:80/20794
+JET綜合,sop://br4.gmtv.net:80/20263
+LIVEABC互動英語頻道,sop://br4.gmtv.net:80/20236
+MOMO綜合臺,sop://br4.gmtv.net:80/20770
+MTV LIVE 臺灣,sop://br4.gmtv.net:80/20267
+TVBS精采,sop://br4.gmtv.net:80/20305
+VIVA 1臺,sop://br4.gmtv.net:80/20055
+ViVa 2臺,sop://br4.gmtv.net:80/20285
+Z頻道,sop://br4.gmtv.net:80/20297
+三立INEWS,sop://br4.gmtv.net:80/20341
+三立戲劇臺,sop://br4.gmtv.net:80/20313
+三立新聞臺,sop://br4.gmtv.net:80/23342
+三立綜合臺,sop://br4.gmtv.net:80/20343
+三立臺灣臺,sop://br4.gmtv.net:80/23340
+三立都會臺,sop://br4.gmtv.net:80/23339
+中天亞洲臺,sop://br4.gmtv.net:80/20370
+中天娛樂臺,sop://br4.gmtv.net:80/20371
+中天綜合臺,sop://br4.gmtv.net:80/20372
+中視CTV,sop://br4.gmtv.net:80/23367
+中視新聞HD,sop://br4.gmtv.net:80/20368
+中視經典臺,sop://br4.gmtv.net:80/20366
+中視菁采臺,sop://br4.gmtv.net:80/20089
+亞洲美食,sop://br4.gmtv.net:80/20361
+人間衛視,sop://br4.gmtv.net:80/20325
+佛衛慈悲臺,sop://br4.gmtv.net:80/20789
+信吉衛視,sop://br4.gmtv.net:80/20333
+信大電視,sop://br4.gmtv.net:80/20142
+八大娛樂,sop://br4.gmtv.net:80/20051
+八大戲劇HD,sop://br4.gmtv.net:80/23274
+八大第1臺HD,sop://br4.gmtv.net:80/20273
+八大精彩,sop://br4.gmtv.net:80/20232
+八大綜合HD,sop://br4.gmtv.net:80/20276
+八大綜藝,sop://br4.gmtv.net:80/20268
+公視2HD,sop://br4.gmtv.net:80/20271
+公視3HD,sop://br4.gmtv.net:80/20298
+公視戲劇,sop://br4.gmtv.net:80/20798
+動物星球,sop://br4.gmtv.net:80/20093
+博斯無限2,sop://br4.gmtv.net:80/20319
+博斯網球,sop://br4.gmtv.net:80/20279
+博斯運動I,sop://br4.gmtv.net:80/20282
+博斯魅力,sop://br4.gmtv.net:80/20091
+原住民族電視,sop://br4.gmtv.net:80/20245
+國興衛視,sop://br4.gmtv.net:80/20147
+壹電視新聞,sop://br4.gmtv.net:80/20363
+大愛一臺,sop://br4.gmtv.net:80/20284
+大愛二臺HD,sop://br4.gmtv.net:80/20086
+大立電視臺,sop://br4.gmtv.net:80/20790
+富立電視臺,sop://br4.gmtv.net:80/20791
+寰宇新聞台灣,sop://br4.gmtv.net:80/20309
+寰宇新聞臺,sop://br4.gmtv.net:80/20310
+寰宇財經臺,sop://br4.gmtv.net:80/20241
+年代MUCH,sop://br4.gmtv.net:80/20312
+年代新聞臺,sop://br4.gmtv.net:80/23337
+幸福空間居家,sop://br4.gmtv.net:80/20238
+影迷數位電影臺,sop://br4.gmtv.net:80/20797
+智林體育臺,sop://br4.gmtv.net:80/20045
+東森戲劇,sop://br4.gmtv.net:80/20288
+東森洋片,sop://br4.gmtv.net:80/23290
+東森綜合,sop://br4.gmtv.net:80/23221
+東森財經新聞,sop://br4.gmtv.net:80/23286
+東森超視,sop://br4.gmtv.net:80/20316
+東森電影,sop://br4.gmtv.net:80/20296
+東風衛視,sop://br4.gmtv.net:80/20767
+民視HD,sop://br4.gmtv.net:80/23334
+民視影劇,sop://br4.gmtv.net:80/20315
+民視新聞臺,sop://br4.gmtv.net:80/23336
+民視旅遊臺,sop://br4.gmtv.net:80/20793
+民視無線臺,sop://br4.gmtv.net:80/20800
+民視第一臺,sop://br4.gmtv.net:80/20365
+民視綜藝,sop://br4.gmtv.net:80/20144
+民視臺灣臺,sop://br4.gmtv.net:80/20335
+海豚綜合台,sop://br4.gmtv.net:80/20330
+生命電視臺,sop://br4.gmtv.net:80/20327
+緯來戲劇臺,sop://br4.gmtv.net:80/20254
+緯來綜合臺,sop://br4.gmtv.net:80/20352
+緯來育樂台,sop://br4.gmtv.net:80/20351
+緯來電影臺,sop://br4.gmtv.net:80/23223
+緯來體育台,sop://br4.gmtv.net:80/20349
+美食星球,sop://br4.gmtv.net:80/20332
+臺灣戲劇臺,sop://br4.gmtv.net:80/20795
+臺視 HD,sop://br4.gmtv.net:80/23344
+臺視新聞臺,sop://br4.gmtv.net:80/20345
+臺視財經,sop://br4.gmtv.net:80/20222
+華藏衛視,sop://br4.gmtv.net:80/20329
+華視新聞資訊,sop://br4.gmtv.net:80/20307
+親子臺,sop://br4.gmtv.net:80/21101
+達文西頻道,sop://br4.gmtv.net:80/20094
+采昌影劇,sop://br4.gmtv.net:80/20095
+金光布袋戲,sop://br4.gmtv.net:80/20237
+電影原聲臺CMUSIC,sop://br4.gmtv.net:80/20239
+霹靂臺灣,sop://br4.gmtv.net:80/20248
+靖天卡通,sop://br4.gmtv.net:80/20231
+靖天國際,sop://br4.gmtv.net:80/20225
+靖天戲劇,sop://br4.gmtv.net:80/20388
+靖天日本,sop://br4.gmtv.net:80/20227
+靖天映畫,sop://br4.gmtv.net:80/20302
+靖天歡樂,sop://br4.gmtv.net:80/20228
+靖天綜合,sop://br4.gmtv.net:80/20230
+靖天育樂,sop://br4.gmtv.net:80/20226
+靖天資訊,sop://br4.gmtv.net:80/20229
+靖天電影臺,sop://br4.gmtv.net:80/20252
+靖洋卡通,sop://br4.gmtv.net:80/20389
+靖洋戲劇,sop://br4.gmtv.net:80/20261
+非凡商業,sop://br4.gmtv.net:80/20220
+非凡新聞HD,sop://br4.gmtv.net:80/23295
+高點綜臺,sop://br4.gmtv.net:80/20355
+龍祥時代,sop://br4.gmtv.net:80/24100
+龍華偶像,sop://br4.gmtv.net:80/20088
+龍華戲劇,sop://br4.gmtv.net:80/20247
+龍華日韓,sop://br4.gmtv.net:80/20145
+龍華經典,sop://br4.gmtv.net:80/20287
+龍華電影,sop://br4.gmtv.net:80/20092
+日本,#genre#
+ABCテレビ,sop://br4.gmtv.net:80/20164
+BS-TBS,sop://br4.gmtv.net:80/20165
+BS10スターチャンネル,sop://br4.gmtv.net:80/20899
+BSテレ東,sop://br4.gmtv.net:80/20183
+BSフジ,sop://br4.gmtv.net:80/20168
+BS日テレ,sop://br4.gmtv.net:80/20170
+BS朝日,sop://br4.gmtv.net:80/20169
+JAPANEWS 24,sop://br4.gmtv.net:80/20181
+JPNスポーツ 1,sop://br4.gmtv.net:80/20171
+JPNスポーツ 2,sop://br4.gmtv.net:80/20172
+JPNスポーツ 3,sop://br4.gmtv.net:80/20173
+JPNスポーツ 4,sop://br4.gmtv.net:80/20174
+MBS チャンネル,sop://br4.gmtv.net:80/20175
+NHK Eテレ,sop://br4.gmtv.net:80/20192
+NHK WORLD JAPAN,sop://br4.gmtv.net:80/50120
+NHK 総合大阪,sop://br4.gmtv.net:80/20179
+WOWOW プライム,sop://br4.gmtv.net:80/20184
+WOWOW ライブ,sop://br4.gmtv.net:80/20185
+キッズステーション,sop://br4.gmtv.net:80/20898
+グリーン チャンネル,sop://br4.gmtv.net:80/20186
+ゴルフネットワーク,sop://br4.gmtv.net:80/20187
+サンテレビ,sop://br4.gmtv.net:80/20188
+スカイA,sop://br4.gmtv.net:80/20189
+チャンネル銀河,sop://br4.gmtv.net:80/20903
+テレビ大阪,sop://br4.gmtv.net:80/20166
+テレビ朝日,sop://br4.gmtv.net:80/20191
+テレビ東京,sop://br4.gmtv.net:80/20193
+フジテレビ,sop://br4.gmtv.net:80/20194
+ムービープラス,sop://br4.gmtv.net:80/20167
+日テレ,sop://br4.gmtv.net:80/20200
+日テレ NEWS24,sop://br4.gmtv.net:80/20196
+日テレ ジータス,sop://br4.gmtv.net:80/20201
+映画・チャンネルNECO,sop://br4.gmtv.net:80/20190
+時代劇専門,sop://br4.gmtv.net:80/20203
+東京MX 1,sop://br4.gmtv.net:80/20182
+東映チャンネル,sop://br4.gmtv.net:80/20906
+衛星劇場,sop://br4.gmtv.net:80/20907
+ＮＨＫ ＢＳ4K,sop://br4.gmtv.net:80/20177
+韓國,#genre#
+CBS,sop://br4.gmtv.net:80/20217
+JTBC,sop://br4.gmtv.net:80/20204
+JTBC GOLF,sop://br4.gmtv.net:80/20208
+JTBC골프,sop://br4.gmtv.net:80/20208
+KBS 1,sop://br4.gmtv.net:80/20213
+KBS 2,sop://br4.gmtv.net:80/20214
+KBS KOREA,sop://br4.gmtv.net:80/20211
+KMTV,sop://br4.gmtv.net:80/20212
+MBC,sop://br4.gmtv.net:80/20210
+MBN,sop://br4.gmtv.net:80/20867
+NBS골프,sop://br4.gmtv.net:80/20207
+SBS,sop://br4.gmtv.net:80/20215
+SBS GOLF,sop://br4.gmtv.net:80/20216
+SBS PLUS,sop://br4.gmtv.net:80/20206
+SBS골프,sop://br4.gmtv.net:80/20216
+SBS플러스,sop://br4.gmtv.net:80/20206
+SPOTV,sop://br4.gmtv.net:80/50127
+SPOTV2,sop://br4.gmtv.net:80/21079
+TVN,sop://br4.gmtv.net:80/20205
+TVN MOVIES,sop://br4.gmtv.net:80/21083
+TV조선,sop://br4.gmtv.net:80/20863
+YTN,sop://br4.gmtv.net:80/20218
+연합뉴스TV,sop://br4.gmtv.net:80/20866
+오락 KMTV,sop://br4.gmtv.net:80/20306
+채널A,sop://br4.gmtv.net:80/20862
+한국경제 TV,sop://br4.gmtv.net:80/20865
+馬來國際,#genre#
+AEC,sop://br4.gmtv.net:80/23418
+AL JAZEERA,sop://br4.gmtv.net:80/20466
+ANIMAX,sop://br4.gmtv.net:80/20251
+AOD 311,sop://br4.gmtv.net:80/23419
+AURA,sop://br4.gmtv.net:80/21034
+AXN,sop://br4.gmtv.net:80/24013
+BADMINTON,sop://br4.gmtv.net:80/20561
+CERIA,sop://br4.gmtv.net:80/20494
+CHANNEL 5,sop://br4.gmtv.net:80/20149
+CHANNEL 8,sop://br4.gmtv.net:80/23150
+CNA,sop://br4.gmtv.net:80/21073
+CNN,sop://br4.gmtv.net:80/21023
+COLORS TAMIL,sop://br4.gmtv.net:80/21074
+CTI ASIA,sop://br4.gmtv.net:80/21025
+FOOD NTWK,sop://br4.gmtv.net:80/21037
+HITS,sop://br4.gmtv.net:80/21041
+KIX,sop://br4.gmtv.net:80/50015
+PHOENIX NEWS,sop://br4.gmtv.net:80/21032
+SUN TV,sop://br4.gmtv.net:80/21056
+TLC,sop://br4.gmtv.net:80/21057
+TVB XING HE,sop://br4.gmtv.net:80/21006
+全佳QUAN JIA,sop://br4.gmtv.net:80/20408
+天映經典CCM,sop://br4.gmtv.net:80/20396
+天映頻道,sop://br4.gmtv.net:80/20242
+愛奇藝iQIYI,sop://br4.gmtv.net:80/20469
+歡喜臺 HUA HEE DAI,sop://br4.gmtv.net:80/23411
+華麗臺 WAH LAI TOI,sop://br4.gmtv.net:80/20496
+美國,#genre#
+ABC,sop://br4.gmtv.net:80/10049
+ABC NEWS,sop://br4.gmtv.net:80/20243
+ADULT SWIM,sop://br4.gmtv.net:80/10086
+AMC,sop://br4.gmtv.net:80/10084
+BBC EARTH 1,sop://br4.gmtv.net:80/21005
+BBC LIFESTYLE,sop://br4.gmtv.net:80/21009
+BBC WORLD NEWS,sop://br4.gmtv.net:80/21072
+BEIN  SPORTS 5,sop://br4.gmtv.net:80/10034
+BEIN SPORT 3,sop://br4.gmtv.net:80/21014
+BEIN SPORTS,sop://br4.gmtv.net:80/21015
+BEIN SPORTS 6,sop://br4.gmtv.net:80/10035
+BEIN SPORTS 7,sop://br4.gmtv.net:80/10036
+BEIN SPORTS 8,sop://br4.gmtv.net:80/10037
+BEIN SPORTS 9,sop://br4.gmtv.net:80/10038
+BEIN SPORTS 10,sop://br4.gmtv.net:80/10039
+BEIN SPORTS 12,sop://br4.gmtv.net:80/10041
+BET SOUL,sop://br4.gmtv.net:80/10085
+BNN BLOOMBERG,sop://br4.gmtv.net:80/20736
+CARTOON NETWORK ENG,sop://br4.gmtv.net:80/21092
+CBC NEWS NETWORK,sop://br4.gmtv.net:80/20741
+CBS HD-US,sop://br4.gmtv.net:80/10032
+CBS SPORTS NETWORK,sop://br4.gmtv.net:80/10031
+CHCH,sop://br4.gmtv.net:80/20704
+CINEMAX-US,sop://br4.gmtv.net:80/10047
+CMT,sop://br4.gmtv.net:80/10087
+CNBC EN,sop://br4.gmtv.net:80/21022
+CNN HD,sop://br4.gmtv.net:80/21023
+COMEDY CENTRAL,sop://br4.gmtv.net:80/10088
+CRAVE 1,sop://br4.gmtv.net:80/20716
+CTV,sop://br4.gmtv.net:80/20703
+CTV 2,sop://br4.gmtv.net:80/20705
+CTV COMEDY,sop://br4.gmtv.net:80/20714
+CTV NEWS,sop://br4.gmtv.net:80/20740
+CTV SCI-FI,sop://br4.gmtv.net:80/20715
+CW,sop://br4.gmtv.net:80/10098
+DISCOVERY 1,sop://br4.gmtv.net:80/20752
+DISCOVERY ASIA,sop://br4.gmtv.net:80/20056
+DISCOVERY SCIENCE,sop://br4.gmtv.net:80/20785
+DW NEWS,sop://br4.gmtv.net:80/20061
+EARTH TV,sop://br4.gmtv.net:80/20364
+EPIX 2,sop://br4.gmtv.net:80/10089
+ESPN,sop://br4.gmtv.net:80/20078
+FOOD NETWORK HD,sop://br4.gmtv.net:80/21037
+FOX NEWS,sop://br4.gmtv.net:80/20763
+FOX NEWS NOW,sop://br4.gmtv.net:80/20763
+FOX WEST,sop://br4.gmtv.net:80/20701
+FXX,sop://br4.gmtv.net:80/10091
+GOLF,sop://br4.gmtv.net:80/23398
+HALLMARK,sop://br4.gmtv.net:80/10092
+HGTV US,sop://br4.gmtv.net:80/10017
+LIFETIME,sop://br4.gmtv.net:80/10042
+NASA LIVE,sop://br4.gmtv.net:80/20347
+NBA US1,sop://br4.gmtv.net:80/10025
+NBC GOLF,sop://br4.gmtv.net:80/10023
+NBC SPORTS BAY AREA,sop://br4.gmtv.net:80/10079
+NBC US 1,sop://br4.gmtv.net:80/10024
+SHOWTIME,sop://br4.gmtv.net:80/10020
+SPORTNET 360,sop://br4.gmtv.net:80/20725
+SPORTNET ON,sop://br4.gmtv.net:80/20722
+SPORTNET ONE,sop://br4.gmtv.net:80/20723
+SPORTNET WORLD,sop://br4.gmtv.net:80/20724
+STARZ  EAST,sop://br4.gmtv.net:80/10094
+STARZ EDGE,sop://br4.gmtv.net:80/10093
+STARZ ENCORE,sop://br4.gmtv.net:80/10095
+SYFY TV,sop://br4.gmtv.net:80/10096
+THE GOLF CHANNEL,sop://br4.gmtv.net:80/10063
+THE WEATHER NETWORK,sop://br4.gmtv.net:80/20737
+TNT,sop://br4.gmtv.net:80/20721
+TRACE SPORT STARS,sop://br4.gmtv.net:80/20046
+TV LAND,sop://br4.gmtv.net:80/10100
+USA NETWORK,sop://br4.gmtv.net:80/10012
+USA NETWORK HD,sop://br4.gmtv.net:80/10012
+WORLD FISHING,sop://br4.gmtv.net:80/20747
+加拿大,#genre#
+BNN BLOOMBERG,sop://br4.gmtv.net:80/20736
+CACC TV,sop://br4.gmtv.net:80/40005
+CBC NEWS,sop://br4.gmtv.net:80/20741
+COOKING CHANNEL CANADA,sop://br4.gmtv.net:80/20713
+CRAVE 1,sop://br4.gmtv.net:80/20716
+DISCOVERY CHANNEL CA,sop://br4.gmtv.net:80/50043
+Food Network CA,sop://br4.gmtv.net:80/20712
+FOOD NETWORK CA,sop://br4.gmtv.net:80/20712
+HGTV CA,sop://br4.gmtv.net:80/20738
+HGTV HD,sop://br4.gmtv.net:80/20738
+HISTORY,sop://br4.gmtv.net:80/20074
+NATIONAL GEOGRAPHIC 1,sop://br4.gmtv.net:80/20700
+NTV 7,sop://br4.gmtv.net:80/20405
+OMNI 1,sop://br4.gmtv.net:80/20726
+OMNI 1 CA,sop://br4.gmtv.net:80/20726
+OMNI 2,sop://br4.gmtv.net:80/20727
+OMNI 2 CA,sop://br4.gmtv.net:80/20727
+SPORTNET ON,sop://br4.gmtv.net:80/20722
+SPORTSNET 360,sop://br4.gmtv.net:80/20725
+The Weather Network CA,sop://br4.gmtv.net:80/20737
+TSN 1,sop://br4.gmtv.net:80/10055
+TSN 2,sop://br4.gmtv.net:80/10056
+TSN 3,sop://br4.gmtv.net:80/10057
+TSN 4,sop://br4.gmtv.net:80/10058
+TSN 5,sop://br4.gmtv.net:80/10059
+英国,#genre#
+AL JAZEERA,sop://br4.gmtv.net:80/20466
+BBC ONE,sop://br4.gmtv.net:80/20980
+CHANNEL 4,sop://br4.gmtv.net:80/20988
+CHANNEL 4 UK,sop://br4.gmtv.net:80/20988
+CHANNEL 5,sop://br4.gmtv.net:80/20989
+ITV 1,sop://br4.gmtv.net:80/20984
+ITV 2,sop://br4.gmtv.net:80/20985
+ITV 3,sop://br4.gmtv.net:80/20986
+ITV 3 FHD,sop://br4.gmtv.net:80/20986
+ITV 4,sop://br4.gmtv.net:80/20987
+LFC TV,sop://br4.gmtv.net:80/20920
+SKY NEWS HD,sop://br4.gmtv.net:80/20085
+SKY NEWS HD 1,sop://br4.gmtv.net:80/20085
+SKY SPORTS F1,sop://br4.gmtv.net:80/10071
+SKY SPORTS MAIN EVENT,sop://br4.gmtv.net:80/10064
+SKY SPORTS MAIN EVENT HD,sop://br4.gmtv.net:80/10060
+SKY SPORTS MIX,sop://br4.gmtv.net:80/10072
+SKY SPORTS MIX 1,sop://br4.gmtv.net:80/10072
+SKY SPORTS NEWS,sop://br4.gmtv.net:80/10019
+SKY SPORTS NEWS  1,sop://br4.gmtv.net:80/10019
+TNT SPORTS 3,sop://br4.gmtv.net:80/10083
+少兒,#genre#
+ANIMAX IDN,sop://br4.gmtv.net:80/50061
+ANIPLUS,sop://br4.gmtv.net:80/50060
+DISNEY CHANNEL,sop://br4.gmtv.net:80/20528
+DISNEY CHANNEL 1,sop://br4.gmtv.net:80/20528
+DISNEY JR HD-US,sop://br4.gmtv.net:80/10054
+DISNEY US 2,sop://br4.gmtv.net:80/10053
+DISNEY XD,sop://br4.gmtv.net:80/10053
+MENTARI TV,sop://br4.gmtv.net:80/50067
+MOMO親子台,sop://br4.gmtv.net:80/21101
+NICK ELODEON US,sop://br4.gmtv.net:80/21029
+NICK JR (ENG),sop://br4.gmtv.net:80/50065
+NICK JR (IDN),sop://br4.gmtv.net:80/50062
+NICK JR.兒童頻道,sop://br4.gmtv.net:80/20472
+NICK.JR,sop://br4.gmtv.net:80/20082
+NICK.JR ENG,sop://br4.gmtv.net:80/20082
+NICKELODEON US,sop://br4.gmtv.net:80/10046
+NICKELODEON-US,sop://br4.gmtv.net:80/10046
+動物星球 1,sop://br4.gmtv.net:80/20093
+動物星球 HD,sop://br4.gmtv.net:80/21003
+東森YOYO,sop://br4.gmtv.net:80/23291
+親子臺 1,sop://br4.gmtv.net:80/20148
+靖天映畫 HD,sop://br4.gmtv.net:80/20302
+龍華卡通,sop://br4.gmtv.net:80/20265
+電影,#genre#
+AFC,sop://br4.gmtv.net:80/50050
+AFC HD,sop://br4.gmtv.net:80/21002
+AMC電影臺,sop://br4.gmtv.net:80/20358
+AXN 臺灣,sop://br4.gmtv.net:80/23244
+BOO HD,sop://br4.gmtv.net:80/20420
+CATCHPLAY電影臺,sop://br4.gmtv.net:80/23050
+CCTV6電影,sop://br4.gmtv.net:80/20009
+CINEMAX(TW),sop://br4.gmtv.net:80/20771
+FASHION ONE,sop://br4.gmtv.net:80/20066
+FOOD NETWORK,sop://br4.gmtv.net:80/21037
+GTV TV,sop://br4.gmtv.net:80/23274
+HBO TW,sop://br4.gmtv.net:80/23071
+三立 INEWS,sop://br4.gmtv.net:80/20341
+中視菁采,sop://br4.gmtv.net:80/20089
+亞洲美食 1,sop://br4.gmtv.net:80/20361
+全球財經台,sop://br4.gmtv.net:80/20328
+台視HD,sop://br4.gmtv.net:80/20283
+國會頻道1,sop://br4.gmtv.net:80/20322
+好萊塢電影,sop://br4.gmtv.net:80/23303
+客家電視,sop://br4.gmtv.net:80/20249
+廣東衛視,sop://br4.gmtv.net:80/20042
+東森戲劇 1,sop://br4.gmtv.net:80/20288
+美亞電影,sop://br4.gmtv.net:80/20387
+美食星球 1,sop://br4.gmtv.net:80/20332
+霹靂臺灣臺,sop://br4.gmtv.net:80/20248
+韓國娛樂KMTV,sop://br4.gmtv.net:80/20306
+體育,#genre#
+ARENA 2,sop://br4.gmtv.net:80/20562
+ARENA HD,sop://br4.gmtv.net:80/20422
+ARENA SPORT 3,sop://br4.gmtv.net:80/10078
+ARENA SPORT 4,sop://br4.gmtv.net:80/10076
+ARENA SPORT 5,sop://br4.gmtv.net:80/10077
+BEIN MAX,sop://br4.gmtv.net:80/21014
+BEIN SPORTS  3,sop://br4.gmtv.net:80/10010
+BEIN SPORTS 1,sop://br4.gmtv.net:80/10008
+BEIN SPORTS 1 ID,sop://br4.gmtv.net:80/50121
+BEIN SPORTS 1 MY,sop://br4.gmtv.net:80/50123
+BEIN SPORTS 2,sop://br4.gmtv.net:80/10009
+BEIN SPORTS 2 ID,sop://br4.gmtv.net:80/50122
+BEIN SPORTS 3,sop://br4.gmtv.net:80/10010
+BEIN SPORTS 4,sop://br4.gmtv.net:80/10011
+BEIN SPORTS MAX,sop://br4.gmtv.net:80/50124
+BT SPORT 3,sop://br4.gmtv.net:80/10083
+CBS SPORTS NETWORK HD,sop://br4.gmtv.net:80/10031
+CCTV16奧林匹克,sop://br4.gmtv.net:80/20618
+CCTV5+體育,sop://br4.gmtv.net:80/20008
+CCTV5體育,sop://br4.gmtv.net:80/23007
+CHAMPIONS TV 1,sop://br4.gmtv.net:80/20552
+CHAMPIONS TV 2,sop://br4.gmtv.net:80/20553
+DAZN TV 1,sop://br4.gmtv.net:80/20331
+DAZN TV 2,sop://br4.gmtv.net:80/20077
+DIGI SPORTS 3 RO,sop://br4.gmtv.net:80/10080
+ELEVEN SPORTS NETWORK-US,sop://br4.gmtv.net:80/10061
+ELTA  4臺,sop://br4.gmtv.net:80/20373
+ELTA 1臺,sop://br4.gmtv.net:80/23253
+ELTA 1臺 HD,sop://br4.gmtv.net:80/23253
+ELTA 2臺,sop://br4.gmtv.net:80/23317
+ELTA 3 臺,sop://br4.gmtv.net:80/23219
+ESPN U HD-US,sop://br4.gmtv.net:80/10030
+ESPN-US,sop://br4.gmtv.net:80/10052
+EUROSPORT HD,sop://br4.gmtv.net:80/21036
+FIGHT SPORT,sop://br4.gmtv.net:80/50126
+FOX SPORTS 1,sop://br4.gmtv.net:80/10029
+FOX SPORTS 1 HD-US,sop://br4.gmtv.net:80/10029
+FOX SPORTS 2,sop://br4.gmtv.net:80/10028
+FOX SPORTS 2 HD-US,sop://br4.gmtv.net:80/10028
+FOXWEST,sop://br4.gmtv.net:80/20701
+GINX ESPORTS TV,sop://br4.gmtv.net:80/20052
+GOLF 1,sop://br4.gmtv.net:80/23398
+J SPORTS 1,sop://br4.gmtv.net:80/20171
+J SPORTS 2,sop://br4.gmtv.net:80/20172
+J SPORTS 3,sop://br4.gmtv.net:80/20173
+J SPORTS 4,sop://br4.gmtv.net:80/20174
+MLB NETWORK HD-US,sop://br4.gmtv.net:80/10027
+MNC SPORT 1,sop://br4.gmtv.net:80/50129
+NBA,sop://br4.gmtv.net:80/20079
+NBA HD-US,sop://br4.gmtv.net:80/10025
+NBA TV,sop://br4.gmtv.net:80/50130
+NBC GOLF-US,sop://br4.gmtv.net:80/10023
+NBC SPORTS BAY AREA 1,sop://br4.gmtv.net:80/10079
+NBC SPORTS NETWORK HD-US,sop://br4.gmtv.net:80/10016
+NBC-US,sop://br4.gmtv.net:80/10024
+NFL NETWORK FHD -US,sop://br4.gmtv.net:80/10022
+NHL NETWORK HD-US,sop://br4.gmtv.net:80/10021
+PINKFONG - LEARN & PLAY,sop://br4.gmtv.net:80/20590
+RTM,sop://br4.gmtv.net:80/20476
+SBS GOLF 1,sop://br4.gmtv.net:80/20216
+SKY SPORTS ARENA HD,sop://br4.gmtv.net:80/10067
+SKY SPORTS CRICKET HD,sop://br4.gmtv.net:80/10069
+SKY SPORTS F1 4K,sop://br4.gmtv.net:80/10071
+SKY SPORTS GOLF HD,sop://br4.gmtv.net:80/10070
+SKY SPORTS MAIN EVENT HD,sop://br4.gmtv.net:80/10064
+SKY SPORTS MIX HD,sop://br4.gmtv.net:80/10072
+SKY SPORTS NEWS HD-GB,sop://br4.gmtv.net:80/10019
+SKY SPORTS RACING,sop://br4.gmtv.net:80/10073
+SPO TV2,sop://br4.gmtv.net:80/21079
+SPOTV STADIA,sop://br4.gmtv.net:80/21012
+SPOTV1,sop://br4.gmtv.net:80/50127
+THE GOLF CHANNEL-US,sop://br4.gmtv.net:80/10063
+TRACE SPORT STARS 1,sop://br4.gmtv.net:80/20046
+TRACE URBAN,sop://br4.gmtv.net:80/20047
+TSN 1 CA,sop://br4.gmtv.net:80/10055
+TSN 2 CA,sop://br4.gmtv.net:80/10056
+TSN 3 CA,sop://br4.gmtv.net:80/10057
+TSN 4 CA,sop://br4.gmtv.net:80/10058
+TSN 5 CA,sop://br4.gmtv.net:80/10059
+USEESPORTS 1,sop://br4.gmtv.net:80/50132
+USEESPORTS 2,sop://br4.gmtv.net:80/50133
+WILLOW CRICKET HD USA,sop://br4.gmtv.net:80/10045
+WWE NETWORK HD-US,sop://br4.gmtv.net:80/10018
+WWE SUPERSLAM-GB,sop://br4.gmtv.net:80/10050
+五星體育,sop://br4.gmtv.net:80/20064
+博斯高球II HD,sop://br4.gmtv.net:80/20278
+廣東體育,sop://br4.gmtv.net:80/20023
+智林體育臺 1,sop://br4.gmtv.net:80/20045
+緯來體育臺 1,sop://br4.gmtv.net:80/20349
+新聞,#genre#
+BBC LIFESTYLE 1,sop://br4.gmtv.net:80/20787
+BBC WORLD NEWS 1,sop://br4.gmtv.net:80/20786
+CNN HD 1,sop://br4.gmtv.net:80/21023
+CP24,sop://br4.gmtv.net:80/20081
+DISCOVERY SCIENCE TW,sop://br4.gmtv.net:80/20785
+ESPN,sop://br4.gmtv.net:80/20078
+EURONEWS ENGLISH,sop://br4.gmtv.net:80/20354
+FRANCE 24,sop://br4.gmtv.net:80/20068
+NASA LIVE 1,sop://br4.gmtv.net:80/20347
+NBC2 NEWS,sop://br4.gmtv.net:80/20357
+TRAVEL CHANNEL,sop://br4.gmtv.net:80/23645
+TVBS新聞,sop://br4.gmtv.net:80/23103
+TVB無線新聞臺 1,sop://br4.gmtv.net:80/23110
+中天新聞臺,sop://br4.gmtv.net:80/23369
+中視新聞,sop://br4.gmtv.net:80/20368
+台視新聞HD,sop://br4.gmtv.net:80/20345
+國興衛視 1,sop://br4.gmtv.net:80/20147
+壹電視新聞 1,sop://br4.gmtv.net:80/20363
+寰宇新聞臺 1,sop://br4.gmtv.net:80/20310
+年代新聞臺 1,sop://br4.gmtv.net:80/23337
+新加坡亞洲新聞 1,sop://br4.gmtv.net:80/20234
+東森新聞,sop://br4.gmtv.net:80/23289
+東森財經,sop://br4.gmtv.net:80/23286
+民視新聞,sop://br4.gmtv.net:80/23336
+視納華仁紀實頻道,sop://br4.gmtv.net:80/20076
+達文西,sop://br4.gmtv.net:80/20094
+鏡新聞,sop://br4.gmtv.net:80/20616
+非凡新聞,sop://br4.gmtv.net:80/23295
+菲律賓,#genre#
+A2Z TV,sop://br4.gmtv.net:80/20884
+ABS-CBN NEWS,sop://br4.gmtv.net:80/20880
+BBC EARTH HD,sop://br4.gmtv.net:80/21005
+DISCOVERY CHANNEL,sop://br4.gmtv.net:80/50043
+DZRH TV,sop://br4.gmtv.net:80/20882
+GMA7,sop://br4.gmtv.net:80/20883
+IBC,sop://br4.gmtv.net:80/20885
+PBARUSH,sop://br4.gmtv.net:80/20889
+PTV4,sop://br4.gmtv.net:80/20890
+TV5 TV,sop://br4.gmtv.net:80/20891
+印度,#genre#
+BOOGLE BOLLYWOOD,sop://br4.gmtv.net:80/20137
+HISTORY TV,sop://br4.gmtv.net:80/20074
+HOLY GOD TV,sop://br4.gmtv.net:80/20127
+INDIA TV,sop://br4.gmtv.net:80/20119
+JAYA MAX,sop://br4.gmtv.net:80/20549
+JAYA MOVIES,sop://br4.gmtv.net:80/21052
+JAYA PLUS,sop://br4.gmtv.net:80/21042
+JAYA TV,sop://br4.gmtv.net:80/20129
+KTV,sop://br4.gmtv.net:80/20138
+MAKKAL TV,sop://br4.gmtv.net:80/21047
+NEWS 7 TAMIL,sop://br4.gmtv.net:80/20120
+POLIMER NEWS,sop://br4.gmtv.net:80/20122
+PUTHIYA THALAIMURAI,sop://br4.gmtv.net:80/20131
+RAJ NEWS,sop://br4.gmtv.net:80/20136
+SIX TV,sop://br4.gmtv.net:80/20133
+SRI SANKARA TAMIL,sop://br4.gmtv.net:80/20126
+STAR ASTRO,sop://br4.gmtv.net:80/21054
+STAR SPORT,sop://br4.gmtv.net:80/10033
+STAR VIJAY,sop://br4.gmtv.net:80/21054
+SUN LIFE,sop://br4.gmtv.net:80/21077
+SUN MUSIC,sop://br4.gmtv.net:80/21055
+SUN NEWS,sop://br4.gmtv.net:80/21031
+SUN TV,sop://br4.gmtv.net:80/21056
+TV5,sop://br4.gmtv.net:80/20132
+VANITHA TV,sop://br4.gmtv.net:80/20128
+VENDHAR TV,sop://br4.gmtv.net:80/20134
+WILLOW CRICKET US,sop://br4.gmtv.net:80/10045
+ZEE TAMIL,sop://br4.gmtv.net:80/21094
+ZEE THIRAI,sop://br4.gmtv.net:80/20139
+泰國,#genre#
+3 บวก,sop://br4.gmtv.net:80/20833
+7เอชดี,sop://br4.gmtv.net:80/20806
+CHANNEL 8 TH,sop://br4.gmtv.net:80/20832
+DLTV 1,sop://br4.gmtv.net:80/20836
+DLTV 2,sop://br4.gmtv.net:80/20837
+DLTV 3,sop://br4.gmtv.net:80/20840
+DLTV 4,sop://br4.gmtv.net:80/20841
+DLTV 5,sop://br4.gmtv.net:80/20842
+HAPPY TV 65,sop://br4.gmtv.net:80/20813
+MV ลาว 5,sop://br4.gmtv.net:80/20812
+MVC,sop://br4.gmtv.net:80/20814
+MVM,sop://br4.gmtv.net:80/20816
+MVTV,sop://br4.gmtv.net:80/20817
+NNU 5 HD,sop://br4.gmtv.net:80/20834
+ONE 31,sop://br4.gmtv.net:80/20809
+THAI PBS 3,sop://br4.gmtv.net:80/20835
+TTD 1,sop://br4.gmtv.net:80/20810
+TVB TH,sop://br4.gmtv.net:80/20826
+VTV,sop://br4.gmtv.net:80/20821
+ชจีเอ็มเอ็ม 25,sop://br4.gmtv.net:80/20808
+ช่อง 8,sop://br4.gmtv.net:80/20807
+บันเทิงเกินร้อย 3,sop://br4.gmtv.net:80/20822
+ราม่า CHANNEL,sop://br4.gmtv.net:80/20824
+ลิโด้ CHANNEL,sop://br4.gmtv.net:80/20825
+สกาล่า CHANNEL,sop://br4.gmtv.net:80/20827
+สยาม CHANNEL,sop://br4.gmtv.net:80/20828
+สามเณรปลูกปัญญาธรรม,sop://br4.gmtv.net:80/20854
+อมรินทร์ทีวี HD,sop://br4.gmtv.net:80/20855
+อีสานทีวี,sop://br4.gmtv.net:80/20830
+เนชั่น ทีวี 22,sop://br4.gmtv.net:80/20856
+เวิร์คพอยท์ ทีวี,sop://br4.gmtv.net:80/20857
+ไทบ้าน 83,sop://br4.gmtv.net:80/20831
+ไทยรัฐ ทีวี HD,sop://br4.gmtv.net:80/20860
+澳大利亞,#genre#
+7-FLIX,sop://br4.gmtv.net:80/20931
+7-MATE,sop://br4.gmtv.net:80/20932
+7-NOW,sop://br4.gmtv.net:80/20634
+7-TWO,sop://br4.gmtv.net:80/20933
+9 NEWS TV,sop://br4.gmtv.net:80/20968
+9-LIFE,sop://br4.gmtv.net:80/20935
+ABC AUSTRALIA,sop://br4.gmtv.net:80/21071
+ABC AUSTRALIA HD,sop://br4.gmtv.net:80/20936
+ABC NEWS 1,sop://br4.gmtv.net:80/20938
+ABC NEWS HD,sop://br4.gmtv.net:80/20243
+ABC TV,sop://br4.gmtv.net:80/20939
+AUSBIZ TV,sop://br4.gmtv.net:80/20967
+BLOOMBERG TV,sop://br4.gmtv.net:80/20943
+CBN NEWS,sop://br4.gmtv.net:80/20293
+EXPO CHANNEL,sop://br4.gmtv.net:80/20944
+FOX SPORTS 501,sop://br4.gmtv.net:80/20945
+FOX SPORTS 502,sop://br4.gmtv.net:80/20946
+FOX SPORTS 503,sop://br4.gmtv.net:80/20947
+FOX SPORTS 504,sop://br4.gmtv.net:80/20948
+FOX SPORTS 505,sop://br4.gmtv.net:80/20949
+FOX SPORTS 506,sop://br4.gmtv.net:80/20950
+FOX SPORTS 507,sop://br4.gmtv.net:80/20951
+FOX SPORTS NEWS,sop://br4.gmtv.net:80/20952
+GUSTO TV,sop://br4.gmtv.net:80/20953
+INSIGHT TV,sop://br4.gmtv.net:80/20954
+INWONDER TV,sop://br4.gmtv.net:80/20956
+JUICE TV,sop://br4.gmtv.net:80/20957
+RACING COM,sop://br4.gmtv.net:80/20959
+SBS FOOD,sop://br4.gmtv.net:80/20961
+SBS VICELAND,sop://br4.gmtv.net:80/20962
+SBS WORLD MOVIES,sop://br4.gmtv.net:80/20963
+SKY NEWS,sop://br4.gmtv.net:80/20964
+SKY RACING 1,sop://br4.gmtv.net:80/20965
+SKY RACING 2,sop://br4.gmtv.net:80/20966
+越南,#genre#
+ANTV VN,sop://br4.gmtv.net:80/20430
+BBC EARTH VN,sop://br4.gmtv.net:80/20788
+BBC LIFESTYLE VN,sop://br4.gmtv.net:80/20787
+DISCOVERY DMAX VN,sop://br4.gmtv.net:80/20058
+DISCOVERY VN,sop://br4.gmtv.net:80/20752
+HBTV VN,sop://br4.gmtv.net:80/20442
+HTV1 VN,sop://br4.gmtv.net:80/20443
+HTV3 VN,sop://br4.gmtv.net:80/20449
+HTV4 VN,sop://br4.gmtv.net:80/20461
+HTV7 VN,sop://br4.gmtv.net:80/20462
+HTV9 VN,sop://br4.gmtv.net:80/20463
+QRT VN,sop://br4.gmtv.net:80/20452
+TIEN GIANG,sop://br4.gmtv.net:80/20458
+VTV1 VN,sop://br4.gmtv.net:80/20429
+VTV2 VN,sop://br4.gmtv.net:80/20431
+VTV3 VN,sop://br4.gmtv.net:80/20432
+VTV4 VN,sop://br4.gmtv.net:80/20434
+VTV5 VN,sop://br4.gmtv.net:80/20435
+VTV7 VN,sop://br4.gmtv.net:80/20437
+VTV8 VN,sop://br4.gmtv.net:80/20440
+VTV9 VN,sop://br4.gmtv.net:80/20441
+印尼,#genre#
+AFC IN,sop://br4.gmtv.net:80/50050
+ARIRANG,sop://br4.gmtv.net:80/50109
+AXN ID,sop://br4.gmtv.net:80/53017
+BLOOMBERG ID,sop://br4.gmtv.net:80/50032
+CHINESE DRAMA,sop://br4.gmtv.net:80/50033
+CNBC  ID,sop://br4.gmtv.net:80/50027
+HBO FAMILY ID,sop://br4.gmtv.net:80/50009
+HBO HD ID,sop://br4.gmtv.net:80/53006
+I - KONSER ID,sop://br4.gmtv.net:80/50115
+KOMPAS TV,sop://br4.gmtv.net:80/50031
+LOVE NATURE,sop://br4.gmtv.net:80/50108
+METRO TV,sop://br4.gmtv.net:80/50030
+PRAMBORS,sop://br4.gmtv.net:80/50116
+RODJA TV,sop://br4.gmtv.net:80/50037
+SCTV,sop://br4.gmtv.net:80/50021
+TLC,sop://br4.gmtv.net:80/50051
+TRANS TV ID,sop://br4.gmtv.net:80/50019
+TVMU ID,sop://br4.gmtv.net:80/50039
