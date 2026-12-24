@@ -25,9 +25,14 @@ https://lihi3.cc/EoBbm
 https://lihi3.cc/uLeTa
 #EXTINF:-1 tvg-id="世新" tvg-name="CHC家庭" tvg-logo="https://www.tbc.net.tw/Upload/EpgChannel/59ce421e-e069-431a-8e63-047d2681da4d.jpg" group-title="其他系列",愛自然4K
 https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
+#EXTINF:-1 tvg-id="世新" tvg-name="CCTV4K" tvg-logo="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CCTV/CCTV4K.png" group-title="其他系列",CCTV4K
+http://39.108.121.82:7004/relay/ysp-cctv4k.m3u8
+#EXTINF:-1 tvg-id="世新" tvg-name="CCTV16 4K" tvg-logo="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CCTV/CCTV16%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B.png" group-title="其他系列",CCTV16 4K
+http://39.108.121.82:7004/relay/ysp-cctv164k.m3u8
 #EXTINF:-1 tvg-id="世新" tvg-name="湖南衛視" tvg-logo="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN4K/湖南卫视4K.png" group-title="其他系列",湖南衛視4K
 http://192.187.124.34:81/live/hnws4k.m3u8
 #EXTINF:-1 tvg-id="世新" tvg-name="江蘇衛視" tvg-logo="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN4K/江苏卫视4K.png" group-title="其他系列",江蘇衛視4K
+http://39.108.121.82:7004/proxy/jstv-676.m3u8
 http://8.138.7.223/tv/jsws4k.php
 #EXTINF:-1 tvg-id="世新" tvg-name="浙江衛視" tvg-logo="https://raw.githubusercontent.com/samkolau/TVLOGO/main/logo/CN4K/浙江卫视4K.png" group-title="其他系列",浙江衛視4K(不穩
 http://45.192.97.170:8880/play/6561.m3u8
@@ -36,7 +41,7 @@ http://livepull-tcyzb.sztv.com.cn/4KBack.m3u8
 #EXTINF:-1 tvg-id="世新" tvg-name="貴州衛視" tvg-logo="https://bkimg.cdn.bcebos.com/pic/0e2442a7d933c895d143bc34114e64f082025aafaa75?x-bce-process=image/format,f_auto/quality,Q_70/resize,m_lfit,limit_1,w_536" group-title="其他系列",貴州衛視4K
 https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 #EXTINF:-1 tvg-id="世新" tvg-name="海峽衛視" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/d/df/Fujian_haixiatv.jpg?utm_source=zh.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled" group-title="其他系列",海峽衛視
-http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=849119120
+http://39.108.121.82:7004/relay/fjtv-province-665248523855695872.m3u8
 #EXTINF:-1 tvg-id="世新" tvg-name="270虎牙" tvg-logo="https://huyaimg.msstatic.com/avatar/1053/1d/d9fb1fe2130e3f7d5e80379b24ebca_180_135.jpg" group-title="其他系列",陳翔六點半
 https://lihi2.cc/cmMaX
 #EXTINF:-1 tvg-id="世新" tvg-name="262鬥魚" tvg-logo="https://apic.douyucdn.cn/upload/avatar/010/51/61/02_avatar_big.jpg" group-title="其他系列",孤獨美食家
@@ -53,7 +58,6 @@ mitv://147.135.39.171:9906/69761bda00023c029386316315e17e92
 mitv://147.135.39.171:9906/69761a590008a2949380532102a85ced
 #EXTINF:-1 tvg-id="世新" tvg-name="TVBS亞洲台" tvg-logo="https://jrys.top/channellogo/%E7%84%A1%E7%B7%9A%E8%A1%9B%E6%98%9F%E4%BA%9E%E6%B4%B2%E5%8F%B0.png" group-title="其他系列",TVBS亞洲台
 http://50.7.38.210:8072/Tvbasia/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=3155278951a318e55c09f7cd2d686077
-https://tv123.cc.cd/live.php?ch=675&sid=12317ab3e8cac9d348562f5b67f24fc1&exp=1798132117&sig=fd737612b6543556f5b25cbee26011d0cc250ddb35a3f66bffb4145403c2a7ca
 http://176868.cloud/506c49c31419ee62f4fa37e97b81cfd3/1f57f5ce5cc25280b5ae2291bf2b1d20/4a8614f9718d283503e6a4328610930e/index.m3u8
 #EXTINF:-1 tvg-id="世新" tvg-name="三立國際台" tvg-logo="https://jrys.top/channellogo/%E4%B8%89%E7%AB%8B%E5%9B%BD%E9%99%85%E5%8F%B0.png" group-title="其他系列",三立國際台
 mitv://147.135.39.171:9906/6aa2b765000999e5418bf3dc02db2d3d
