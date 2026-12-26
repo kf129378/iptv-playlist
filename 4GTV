@@ -13,13 +13,13 @@ http://192.187.124.34:81/live/qsjl.m3u8
 http://192.187.124.34:81/live/hsomyy.m3u8
 #EXTINF:-1 tvg-id="世新" tvg-name="CATCHplay" tvg-logo="https://iptv.yang-1989.xyz/logo/CATCHPLAY電影台.webp" group-title="其他系列",CATCHPlay電影
 https://lihi2.cc/COtBl
-#EXTINF:-1 tvg-id="世新" tvg-name="HBO強檔" tvg-logo="https://jrys.top/channellogo/HBO%E5%BC%BA%E6%A1%A3.png" group-title="其他系列",HBO強檔
-https://lihi2.cc/I1kEn
 http://176868.cloud/1ec77c9343fadaa35b509f40e07fa660/1f57f5ce5cc25280b5ae2291bf2b1d20/df324d31a8c3fc947b0ba74d8aac58de/index.m3u8
 #EXTINF:-1 tvg-id="世新" tvg-name="PopC" tvg-logo="https://iptv.yang-1989.xyz/logo/PopC.webp" group-title="其他系列",PopC
 https://lihi.cc/Gp1Qg
 #EXTINF:-1 tvg-id="世新" tvg-name="KIX" tvg-logo="https://jrys.top/channellogo/KIX.png" group-title="其他系列",KIX
 https://tvbox.catvod.com/aliiptv/live/kix.m3u8?h=d88038bc5487d4b35f85fa9e5e50f736&e=1798909397
+#EXTINF:-1 tvg-id="世新" tvg-name="HBO強檔" tvg-logo="https://jrys.top/channellogo/HBO%E5%BC%BA%E6%A1%A3.png" group-title="其他系列",HBO強檔
+https://lihi2.cc/I1kEn
 #EXTINF:-1 tvg-id="世新" tvg-name="CHC影迷" tvg-logo="https://jrys.top/channellogo/CHC%E5%BD%B1%E8%BF%B7%E7%94%B5%E5%BD%B1.png" group-title="其他系列",CHC影迷
 https://lihi3.cc/0ukYX
 #EXTINF:-1 tvg-id="世新" tvg-name="CHC動作" tvg-logo="https://jrys.top/channellogo/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png" group-title="其他系列",CHC動作
