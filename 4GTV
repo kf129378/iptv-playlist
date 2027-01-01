@@ -11,7 +11,7 @@ https://lihi.cc/SKPsj
 https://lihi2.cc/JXZTz
 #EXTINF:-1 tvg-id="世新" tvg-name="寰宇新聞" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@149@1841.png" group-title="其他系列",寰宇新聞
 https://lihi.cc/Q7gUm
-#EXTINF:-1 tvg-id="世新" tvg-name="中視新聞" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@149@1841.png" group-title="其他系列",中視新聞
+#EXTINF:-1 tvg-id="世新" tvg-name="中視新聞" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@30@1567.png" group-title="其他系列",中視新聞
 http://220.135.64.124:5050/of-4gtv-4gtv074/index.m3u8?proxy=true
 #EXTINF:-1 tvg-id="世新" tvg-name="求索紀錄" tvg-logo="https://bkimg.cdn.bcebos.com/pic/8b13632762d0f70343dbf12502fa513d2797c5da" group-title="其他系列",求索紀錄
 http://192.187.124.34:81/live/qsjl.m3u8
